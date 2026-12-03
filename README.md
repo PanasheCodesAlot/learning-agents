@@ -1,6 +1,8 @@
 # Learning Agents
 ### An interactive, two-stage AI learning framework
 
+(To get started check out how-to-use.md)
+
 Learning Agents is a customizable educational framework designed to help people develop genuine understanding of unfamiliar or complex subjects.
 
 It consists of two complementary AI learning agents:
